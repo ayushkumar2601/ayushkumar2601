@@ -20,6 +20,10 @@
 </div>
 <div align="center">
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ayushkumar2601/my-book/main/CAT-KNIGHT/images/preview.gif" alt="Cat Knight" width="550" />
+</div>
+
 # My Tech Stack
 
 </div>
