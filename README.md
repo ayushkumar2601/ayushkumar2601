@@ -18,11 +18,14 @@
   <img src="meow.gif" alt="Meow">
   <p><i>Have good day ❤️</i></p>
 </div>
-<div align="center">
+
+---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ayushkumar2601/my-book/main/CAT-KNIGHT/images/preview.gif" alt="Cat Knight" width="550" />
+  <img src="cat-knight.gif" alt="Cat Knight" width="550" />
 </div>
+
+<div align="center">
 
 # My Tech Stack
 
