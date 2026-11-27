@@ -21,9 +21,9 @@
 
 ---
 
-<div align="center">
+<!-- <div align="center">
   <img src="cat-knight.gif" alt="Cat Knight" width="550" />
-</div>
+</div> -->
 
 <div align="center">
 
